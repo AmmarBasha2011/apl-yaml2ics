@@ -1,20 +1,20 @@
 {
-  "name": "yaml2ics",
-  "package": "yaml2ics",
-  "version": "1.0.0",
-  "title": "مكتبة yaml2ics — مكتبة yaml2ics للغة APL للغة APL",
-  "description": "مكتبة yaml2ics للغة APL. كلمات عربية للغة APL تلف حزمة yaml2ics.",
-  "entry": "yaml2ics_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "yaml2ics"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "yaml2ics"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-yaml2ics"
+ "name": "yaml2ics",
+ "package": "yaml2ics",
+ "version": "1.0.0",
+ "title": "مكتبة yaml2ics للغة APL",
+ "description": "مكتبة yaml2ics للغة APL. كلمات عربية للغة APL تلف حزمة yaml2ics.",
+ "entry": "yaml2ics_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "yaml2ics"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "yaml2ics"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-yaml2ics"
 }
