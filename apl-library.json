@@ -3,7 +3,7 @@
  "package": "yaml2ics",
  "version": "1.0.0",
  "title": "مكتبة yaml2ics للغة APL",
- "description": "مكتبة yaml2ics للغة APL. كلمات عربية للغة APL تلف حزمة yaml2ics.",
+ "description": "تحويل ملفات YAML إلى تقويم ICS بأسماء عربية: الأحداث والتكرار.",
  "entry": "yaml2ics_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
